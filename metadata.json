@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Join the Team",
+  "description": "Register an account and make a membership payment seamlessly to join the team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
